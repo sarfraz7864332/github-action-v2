@@ -30,6 +30,7 @@ jobs:
 
       - name: Upload Build Artifact (WAR)
         uses: actions/upload-artifact@v4
+        id: test
         with:
           name: vprofile-app
           path: target/*.war
